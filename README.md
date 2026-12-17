@@ -1,5 +1,7 @@
 # 黃仁勳國會聽證事件全紀錄（2026 年 10–12 月）
 
+> 🌐 **網頁版**：https://1235-dan.github.io/Jensen-Huang/ （排版較易閱讀；原始檔為 [index.html](index.html)）
+
 > 整理日期：2026 年 12 月 17 日
 > 內容依據：CNBC、TechCrunch、CBS、NBC、Boston Globe、Yahoo Finance、OPB/NPR、Fortune、紐約時報（經 Irish Times 轉載）、TechTimes、Benzinga、Digitimes 等公開報導。
 > **閱讀須知**：本文所有引語皆取自新聞報導對聽證紀錄的轉述，並非逐字稿原文。部分閉門聽證內容來自匿名消息來源，文中會標示「〔匿名消息〕」；各媒體說法不一致處會標示「〔說法不一〕」。
